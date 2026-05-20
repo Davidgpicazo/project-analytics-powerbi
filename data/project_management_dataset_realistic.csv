@@ -1,0 +1,41 @@
+Project_ID,Project_Name,Client,Project_Manager,Start_Date,End_Date,Planned_End_Date,Budget,Actual_Cost,Status,Priority,Team_Size,Progress_Percentage,Risk_Level,Department
+P001,ERP Implementation,Client A,Laura Gómez,2024-01-10,2024-06-15,2024-05-30,120000,135000,Completed,High,8,100,Medium,IT
+P002,Website Redesign,Client B,Carlos Ruiz,2024-02-01,2024-04-20,2024-04-15,40000,38000,Completed,Medium,5,100,Low,Marketing
+P003,Mobile App,Client C,Ana Torres,2024-03-05,,2024-09-01,90000,45000,In Progress,High,7,50,High,IT
+P004,Data Migration,Client D,Javier López,2024-01-20,2024-03-30,2024-03-15,30000,35000,Completed,Medium,4,100,Medium,IT
+P005,CRM Integration,Client E,Laura Gómez,2024-04-10,,2024-10-01,70000,20000,In Progress,High,6,30,High,Sales
+P006,SEO Optimization,Client F,Carlos Ruiz,2024-02-15,2024-05-10,2024-05-01,20000,18000,Completed,Low,3,100,Low,Marketing
+P007,Cloud Migration,Client G,Ana Torres,2024-03-01,,2024-08-30,150000,80000,In Progress,High,9,60,High,IT
+P008,Product Launch,Client H,Javier López,2024-01-05,2024-02-28,2024-02-20,50000,60000,Completed,High,6,100,Medium,Marketing
+P009,Automation Project,Client I,Laura Gómez,2024-05-01,,2024-11-01,80000,10000,In Progress,Medium,5,20,Low,Operations
+P010,AI Chatbot,Client J,Ana Torres,2024-04-01,,2024-12-01,110000,30000,In Progress,High,8,25,High,IT
+P011,Logistics Tracking Platform,Client A,Lucía Martín,2023-09-29,,2024-05-21,28373,15816,In Progress,Low,10,25,Low,IT
+P012,Cybersecurity Enhancement Program,Client A,Javier López,2026-02-09,,2026-07-01,106131,25669,Delayed,Medium,11,50,Low,Sales
+P013,Order Management System (OMS),Client D,Ana Torres,2024-01-25,2024-04-05,2024-04-03,74278,41849,Completed,Medium,5,100,Medium,Finance
+P014,Smart Warehouse Initiative,Client D,Carlos Ruiz,2025-10-30,,2026-07-21,39740,0,Planned,Low,10,0,Medium,Operations
+P015,Energy Efficiency Optimization,Client A,Laura Gómez,2022-09-06,,2023-08-05,78647,27180,In Progress,Low,8,64,High,IT
+P016,Quality Control Automation,Client F,David Pérez,2022-02-27,,2022-10-27,89214,0,Planned,Medium,6,0,Medium,Sales
+P017,Subscription Management Platform,Client J,Marta Sánchez,2024-05-26,,2024-09-25,138870,78946,In Progress,High,5,84,Low,IT
+P018,Risk Management Platform,Client B,David Pérez,2025-07-18,,2026-04-24,62092,53275,Delayed,Medium,12,80,Medium,Marketing
+P019,Digital Marketing Analytics,Client D,Javier López,2025-10-06,,2026-08-01,134391,71334,In Progress,Medium,11,56,Low,Operations
+P020,Retail POS Integration,Client F,Laura Gómez,2024-07-21,,2025-05-28,127145,132039,In Progress,Medium,5,33,Medium,Finance
+P021,Cloud Infrastructure Migration,Client B,Carlos Ruiz,2026-07-05,,2027-01-25,59157,40892,In Progress,High,11,32,Medium,IT
+P022,Vendor Management System,Client E,Marta Sánchez,2022-01-12,,2022-05-25,117160,96652,In Progress,High,8,37,Low,Finance
+P023,Fleet Management System,Client D,Ana Torres,2026-05-13,,2026-09-03,110386,0,Planned,High,3,0,High,Operations
+P024,Customer Experience Redesign,Client F,Ana Torres,2022-10-06,2023-10-12,2023-09-12,110062,122742,Completed,High,6,100,High,Finance
+P025,IoT Factory Monitoring System,Client I,Carlos Ruiz,2026-11-06,2027-05-25,2027-04-26,65749,33778,Completed,High,3,100,Low,Sales
+P026,Operations Control Tower,Client I,David Pérez,2022-12-30,2023-11-17,2023-10-19,51838,22241,Completed,Medium,5,100,Medium,Sales
+P027,CRM Salesforce Implementation,Client F,Laura Gómez,2022-06-28,2023-03-07,2023-03-10,89983,57961,Completed,Low,10,100,Medium,Sales
+P028,HR Digital Transformation,Client B,Carlos Ruiz,2023-03-21,,2023-07-26,47416,14792,Delayed,Medium,4,51,High,Marketing
+P029,Billing System Upgrade,Client J,Carlos Ruiz,2022-08-14,,2022-11-09,91164,38184,Delayed,High,9,42,High,IT
+P030,Product Lifecycle Management (PLM),Client F,Laura Gómez,2024-11-25,,2025-07-18,24976,22447,In Progress,Medium,11,10,Medium,Finance
+P031,Document Management System (DMS),Client C,Lucía Martín,2025-03-19,,2026-03-21,148160,0,Planned,High,3,0,High,Operations
+P032,Pricing Optimization Engine,Client G,Laura Gómez,2025-03-03,,2025-07-15,44893,0,Planned,Medium,5,0,High,Operations
+P033,ERP SAP Rollout Europe,Client J,Laura Gómez,2024-09-14,,2025-08-22,64680,0,Planned,High,8,0,Medium,Operations
+P034,Fraud Detection System,Client G,Laura Gómez,2026-06-10,,2027-03-14,137320,0,Planned,Medium,10,0,Low,IT
+P035,AI Demand Forecasting System,Client E,Javier López,2026-01-07,,2026-07-24,32762,22931,In Progress,High,7,87,Low,Sales
+P036,Workforce Planning Tool,Client E,Lucía Martín,2025-08-08,,2026-02-21,111058,44490,Delayed,Medium,6,26,Low,Operations
+P037,Manufacturing Execution System (MES),Client H,Lucía Martín,2026-09-02,,2027-07-02,119791,0,Planned,High,9,0,High,Sales
+P038,Inventory Management Upgrade,Client J,David Pérez,2024-11-18,,2025-05-29,54454,30521,Delayed,Low,5,66,High,Operations
+P039,Financial Reporting Automation,Client D,Marta Sánchez,2023-10-16,,2024-11-07,27996,10469,Delayed,Medium,10,70,High,Sales
+P040,Knowledge Management Platform,Client F,Carlos Ruiz,2024-10-19,,2025-09-08,48828,14220,Delayed,Low,5,59,High,IT
